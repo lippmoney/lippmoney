@@ -37,6 +37,7 @@ It's **Lippmann**.
 - 🏗️ [Pacific Project Controls](https://pacificcontrolsgroup.com/authors/ryan-lippmann/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/ryanlippmann/)
 - ✍️ [Medium](https://medium.com/@ryanlippmann)
+- 📰 [Substack](https://substack.com/@ryanlippmann)
 - 📺 [YouTube](https://www.youtube.com/@ryanlippmann)
 - 🏢 [Crunchbase](https://www.crunchbase.com/person/ryan-lippmann)
 - 🎬 [IMDb](https://www.imdb.com/name/nm0513668/)
