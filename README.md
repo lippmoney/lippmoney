@@ -17,6 +17,11 @@ It's **Lippmann**.
 - [Shriners structural milestone](https://www.dpr.com/media/press-releases/dpr-celebrates-structural-milestone-on-new-medical-center-in-pasadena-for-s) — DPR's project release identifies me as its Senior Project Manager.
 - [Healthcare expansion trends](https://www.bisnow.com/news/national/healthcare/exclusive-qa-dpr-construction-senior-project-manager-on-trends-in-healthcare-expansion-60026) — a Bisnow Q&A from my work as a DPR Construction senior project manager.
 - [Pacific Project Controls resource library](https://pacificcontrolsgroup.com/resources/) — eight free guides with fictional worked examples for owner reporting, change control, closeout, and schedule review; my [author page](https://pacificcontrolsgroup.com/authors/ryan-lippmann/) introduces the practice.
+- [Orange County institutional construction: three release gates](https://www.linkedin.com/pulse/orange-county-institutional-construction-three-release-ryan-lippmann-dijwc/) — written release gates that keep occupied healthcare and university campuses running.
+- [Why a contractor forecast is not a vendor commitment](https://www.linkedin.com/pulse/why-contractor-forecast-vendor-commitment-california-ryan-lippmann-hcgtc/) — separating general-contractor planning estimates from factory-confirmed delivery dates.
+- [Stored materials vs. physical progress](https://medium.com/@ryanlippmann/stored-materials-vs-physical-progress-auditing-a-california-construction-pay-application-72b03761a5e0) — auditing California construction pay applications without delaying procurement or paying twice.
+- [Start with the specifications](https://ryanlippmann.substack.com/p/start-with-the-specifications-streamlining) — streamlining construction submittals without sidestepping design authority.
+- [Why I started Project Controls Notes in Orange County](https://ryanlippmann.substack.com/p/why-i-started-project-controls-notes) — introducing the Substack publication and open-access field notes.
 - [Give every open construction decision a consequence](https://www.linkedin.com/pulse/give-every-open-construction-decision-consequence-ryan-lippmann-ujcjc/) — tying each open decision to what it holds up.
 - [A useful schedule check explains what it cannot know](https://medium.com/@ryanlippmann/a-useful-schedule-check-explains-what-it-cannot-know-ec19139bf10a) — what an automated schedule check can and cannot tell you.
 - [Measurement beats opinion, every time](https://www.linkedin.com/pulse/measurement-beats-opinion-every-time-ryan-lippmann-yvlwc) — the rule I carry from jobsites into engines.
@@ -37,7 +42,7 @@ It's **Lippmann**.
 - 🏗️ [Pacific Project Controls](https://pacificcontrolsgroup.com/authors/ryan-lippmann/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/ryanlippmann/)
 - ✍️ [Medium](https://medium.com/@ryanlippmann)
-- 📰 [Substack](https://substack.com/@ryanlippmann)
+- 📰 [Substack](https://substack.com/@ryanlippmann) · [Project Controls Notes](https://ryanlippmann.substack.com/)
 - 📺 [YouTube](https://www.youtube.com/@ryanlippmann)
 - 🏢 [Crunchbase](https://www.crunchbase.com/person/ryan-lippmann)
 - 🎬 [IMDb](https://www.imdb.com/name/nm0513668/)
