@@ -17,6 +17,7 @@ It's **Lippmann**.
 - [Shriners structural milestone](https://www.dpr.com/media/press-releases/dpr-celebrates-structural-milestone-on-new-medical-center-in-pasadena-for-s) — DPR's project release identifies me as its Senior Project Manager.
 - [Healthcare expansion trends](https://www.bisnow.com/news/national/healthcare/exclusive-qa-dpr-construction-senior-project-manager-on-trends-in-healthcare-expansion-60026) — a Bisnow Q&A from my work as a DPR Construction senior project manager.
 - [Pacific Project Controls resource library](https://pacificcontrolsgroup.com/resources/) — eight free guides with fictional worked examples for owner reporting, change control, closeout, and schedule review; my [author page](https://pacificcontrolsgroup.com/authors/ryan-lippmann/) introduces the practice.
+- [Occupied-facility phasing reviews for Orange County healthcare projects](https://pacificcontrolsgroup.com/articles/occupied-facility-phasing-reviews/) — protecting active patient-care operations through written release gates and confirmed trade windows on Pacific Project Controls.
 - [Orange County institutional construction: three release gates](https://www.linkedin.com/pulse/orange-county-institutional-construction-three-release-ryan-lippmann-dijwc/) — written release gates that keep occupied healthcare and university campuses running.
 - [Why a contractor forecast is not a vendor commitment](https://www.linkedin.com/pulse/why-contractor-forecast-vendor-commitment-california-ryan-lippmann-hcgtc/) — separating general-contractor planning estimates from factory-confirmed delivery dates.
 - [Stored materials vs. physical progress](https://medium.com/@ryanlippmann/stored-materials-vs-physical-progress-auditing-a-california-construction-pay-application-72b03761a5e0) — auditing California construction pay applications without delaying procurement or paying twice.
@@ -50,4 +51,4 @@ It's **Lippmann**.
 - 👤 [Gravatar](https://gravatar.com/lippmoney)
 - 🔗 [Linktree](https://linktr.ee/ryanlippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
-- 🔧 [TuneView](https://www.tuneview.io)
+- 🔧 [TuneView](https://www.tuneview.io) · [LambdaWorx](https://lambdaworx.co/)
