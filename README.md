@@ -51,4 +51,4 @@ It's **Lippmann**.
 - 👤 [Gravatar](https://gravatar.com/lippmoney)
 - 🔗 [Linktree](https://linktr.ee/ryanlippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
-- 🔧 [TuneView](https://www.tuneview.io) · [LambdaWorx](https://lambdaworx.co/)
+- 🔧 [TuneView](https://www.tuneview.io) · [Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [LambdaWorx](https://lambdaworx.co/)
