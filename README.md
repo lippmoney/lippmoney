@@ -35,6 +35,9 @@ It's **Lippmann**.
 
 - [2015 Sierra — 416ci + Whipple build thread](https://www.performancetrucks.net/forums/projects-gallery-189/2015-sierra-1500-416-whipple-street-ish-truck-build-6-mo-datalogs-561920/) — six months of datalogs behind a supercharged stroker.
 - [The 416 philosophy](https://ryanlippmann.com/blog/the-416-philosophy/) — why the truck is the test bench.
+- [Ryan Lippmann — TuneView HP Tuners datalog workflow (Orange County, California)](https://www.instagram.com/tuneview.io/reel/Dgx73e4Aslr/) — upload, pre-flight channel check, P1–P4 grading, and pre-flash Copy-with-Axis verification on `@tuneview.io`.
+- [Ryan Lippmann — Gen 5 LT torque management spark pull vs. knock retard](https://www.instagram.com/tuneview.io/reel/Dgx8P_Xgf_9/) — isolating Peak Torque limits from phantom detonation in HP Tuners on `@tuneview.io`.
+- [Ryan Lippmann — 416 Whipple Sierra revision loop verification](https://www.instagram.com/tuneview.io/reel/Dgx8fqQAbf-/) — measuring VVE fueling convergence from Round 1 to Round 2 on `@tuneview.io`.
 
 ## Elsewhere
 
@@ -51,4 +54,4 @@ It's **Lippmann**.
 - 👤 [Gravatar](https://gravatar.com/lippmoney)
 - 🔗 [Linktree](https://linktr.ee/ryanlippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
-- 🔧 [TuneView](https://www.tuneview.io) · [Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [LambdaWorx](https://lambdaworx.co/)
+- 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [LambdaWorx](https://lambdaworx.co/)
