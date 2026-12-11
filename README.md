@@ -39,6 +39,7 @@ It's **Lippmann**.
 - [Ryan Lippmann — TuneView HP Tuners datalog workflow](https://www.instagram.com/tuneview.io/reel/Dgx73e4Aslr/) — upload, pre-flight channel check, P1–P4 grading, and pre-flash Copy-with-Axis verification on `@tuneview.io`.
 - [Ryan Lippmann — Gen 5 LT torque management spark pull vs. knock retard](https://www.instagram.com/tuneview.io/reel/Dgx8P_Xgf_9/) — isolating Peak Torque limits from phantom detonation in HP Tuners on `@tuneview.io`.
 - [Ryan Lippmann — 416 Whipple Sierra revision loop verification](https://www.instagram.com/tuneview.io/reel/Dgx8fqQAbf-/) — measuring VVE fueling convergence from Round 1 to Round 2 on `@tuneview.io`.
+- YouTube Shorts on `@ryanlippmann`: [HP Tuners datalog workflow](https://www.youtube.com/shorts/Z-05jcBGKFU) · [Gen 5 LT spark pull: torque management vs. knock](https://www.youtube.com/shorts/MS_8q_N9KpU) · [416 Whipple Sierra VVE revision loop](https://www.youtube.com/shorts/7IvZXQM2PPk).
 
 ## Elsewhere
 
