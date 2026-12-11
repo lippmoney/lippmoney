@@ -59,5 +59,6 @@ It's **Lippmann**.
 - 🔗 [Linktree](https://linktr.ee/ryanlippmann)
 - 📽️ [SpeakerDeck](https://speakerdeck.com/ryanlippmann)
 - 💬 [Quora](https://www.quora.com/profile/Ryan-Lippmann)
+- 🪪 [About.me](https://about.me/ryanlippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
 - 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [TikTok (@tuneview.io)](https://www.tiktok.com/@tuneview.io) · [LambdaWorx](https://lambdaworx.co/)
