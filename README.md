@@ -40,6 +40,7 @@ It's **Lippmann**.
 - [Ryan Lippmann — Gen 5 LT torque management spark pull vs. knock retard](https://www.instagram.com/tuneview.io/reel/Dgx8P_Xgf_9/) — isolating Peak Torque limits from phantom detonation in HP Tuners on `@tuneview.io`.
 - [Ryan Lippmann — 416 Whipple Sierra revision loop verification](https://www.instagram.com/tuneview.io/reel/Dgx8fqQAbf-/) — measuring VVE fueling convergence from Round 1 to Round 2 on `@tuneview.io`.
 - YouTube Shorts on `@ryanlippmann`: [HP Tuners datalog workflow](https://www.youtube.com/shorts/Z-05jcBGKFU) · [Gen 5 LT spark pull: torque management vs. knock](https://www.youtube.com/shorts/MS_8q_N9KpU) · [416 Whipple Sierra VVE revision loop](https://www.youtube.com/shorts/7IvZXQM2PPk).
+- TikTok on [`@tuneview.io`](https://www.tiktok.com/@tuneview.io): [HP Tuners datalog workflow](https://www.tiktok.com/@tuneview.io/video/7717928122322128142) · [Gen 5 LT spark pull](https://www.tiktok.com/@tuneview.io/video/7717927392056020237) · [416 Whipple Sierra VVE revision loop](https://www.tiktok.com/@tuneview.io/video/7717929088609963278).
 
 ## Elsewhere
 
@@ -56,4 +57,4 @@ It's **Lippmann**.
 - 👤 [Gravatar](https://gravatar.com/lippmoney)
 - 🔗 [Linktree](https://linktr.ee/ryanlippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
-- 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [LambdaWorx](https://lambdaworx.co/)
+- 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [TikTok (@tuneview.io)](https://www.tiktok.com/@tuneview.io) · [LambdaWorx](https://lambdaworx.co/)
