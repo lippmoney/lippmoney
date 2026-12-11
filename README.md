@@ -35,6 +35,7 @@ It's **Lippmann**.
 
 - [2015 Sierra — 416ci + Whipple build thread](https://www.performancetrucks.net/forums/projects-gallery-189/2015-sierra-1500-416-whipple-street-ish-truck-build-6-mo-datalogs-561920/) — six months of datalogs behind a supercharged stroker.
 - [The 416 philosophy](https://ryanlippmann.com/blog/the-416-philosophy/) — why the truck is the test bench.
+- [Why WOT spark pull on a Gen 5 LT is often torque management, not knock](https://medium.com/@ryanlippmann/why-wide-open-throttle-spark-pull-on-a-gen-5-lt-is-often-torque-management-not-knock-86dce621c440) — isolating Peak Torque limits from detonation in HP Tuners datalogs.
 - [Ryan Lippmann — TuneView HP Tuners datalog workflow](https://www.instagram.com/tuneview.io/reel/Dgx73e4Aslr/) — upload, pre-flight channel check, P1–P4 grading, and pre-flash Copy-with-Axis verification on `@tuneview.io`.
 - [Ryan Lippmann — Gen 5 LT torque management spark pull vs. knock retard](https://www.instagram.com/tuneview.io/reel/Dgx8P_Xgf_9/) — isolating Peak Torque limits from phantom detonation in HP Tuners on `@tuneview.io`.
 - [Ryan Lippmann — 416 Whipple Sierra revision loop verification](https://www.instagram.com/tuneview.io/reel/Dgx8fqQAbf-/) — measuring VVE fueling convergence from Round 1 to Round 2 on `@tuneview.io`.
