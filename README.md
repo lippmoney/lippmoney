@@ -18,11 +18,11 @@ It's **Lippmann**.
 - [Healthcare expansion trends](https://www.bisnow.com/news/national/healthcare/exclusive-qa-dpr-construction-senior-project-manager-on-trends-in-healthcare-expansion-60026) — a Bisnow Q&A from my work as a DPR Construction senior project manager.
 - [Pacific Project Controls resource library](https://pacificcontrolsgroup.com/resources/) — eight free guides with fictional worked examples for owner reporting, change control, closeout, and schedule review; my [author page](https://pacificcontrolsgroup.com/authors/ryan-lippmann/) introduces the practice.
 - [Occupied-facility phasing reviews for Orange County healthcare projects](https://pacificcontrolsgroup.com/articles/occupied-facility-phasing-reviews/) — protecting active patient-care operations through written release gates and confirmed trade windows on Pacific Project Controls.
-- [Orange County institutional construction: three release gates](https://www.linkedin.com/pulse/orange-county-institutional-construction-three-release-ryan-lippmann-dijwc/) — written release gates that keep occupied healthcare and university campuses running.
+- [Institutional construction: three release gates](https://www.linkedin.com/pulse/orange-county-institutional-construction-three-release-ryan-lippmann-dijwc/) — written release gates that keep occupied healthcare and university campuses running.
 - [Why a contractor forecast is not a vendor commitment](https://www.linkedin.com/pulse/why-contractor-forecast-vendor-commitment-california-ryan-lippmann-hcgtc/) — separating general-contractor planning estimates from factory-confirmed delivery dates.
 - [Stored materials vs. physical progress](https://medium.com/@ryanlippmann/stored-materials-vs-physical-progress-auditing-a-california-construction-pay-application-72b03761a5e0) — auditing California construction pay applications without delaying procurement or paying twice.
 - [Start with the specifications](https://ryanlippmann.substack.com/p/start-with-the-specifications-streamlining) — streamlining construction submittals without sidestepping design authority.
-- [Why I started Project Controls Notes in Orange County](https://ryanlippmann.substack.com/p/why-i-started-project-controls-notes) — introducing the Substack publication and open-access field notes.
+- [Why I started Project Controls Notes](https://ryanlippmann.substack.com/p/why-i-started-project-controls-notes) — introducing the Substack publication and open-access field notes.
 - [Give every open construction decision a consequence](https://www.linkedin.com/pulse/give-every-open-construction-decision-consequence-ryan-lippmann-ujcjc/) — tying each open decision to what it holds up.
 - [A useful schedule check explains what it cannot know](https://medium.com/@ryanlippmann/a-useful-schedule-check-explains-what-it-cannot-know-ec19139bf10a) — what an automated schedule check can and cannot tell you.
 - [Measurement beats opinion, every time](https://www.linkedin.com/pulse/measurement-beats-opinion-every-time-ryan-lippmann-yvlwc) — the rule I carry from jobsites into engines.
@@ -35,7 +35,7 @@ It's **Lippmann**.
 
 - [2015 Sierra — 416ci + Whipple build thread](https://www.performancetrucks.net/forums/projects-gallery-189/2015-sierra-1500-416-whipple-street-ish-truck-build-6-mo-datalogs-561920/) — six months of datalogs behind a supercharged stroker.
 - [The 416 philosophy](https://ryanlippmann.com/blog/the-416-philosophy/) — why the truck is the test bench.
-- [Ryan Lippmann — TuneView HP Tuners datalog workflow (Orange County, California)](https://www.instagram.com/tuneview.io/reel/Dgx73e4Aslr/) — upload, pre-flight channel check, P1–P4 grading, and pre-flash Copy-with-Axis verification on `@tuneview.io`.
+- [Ryan Lippmann — TuneView HP Tuners datalog workflow](https://www.instagram.com/tuneview.io/reel/Dgx73e4Aslr/) — upload, pre-flight channel check, P1–P4 grading, and pre-flash Copy-with-Axis verification on `@tuneview.io`.
 - [Ryan Lippmann — Gen 5 LT torque management spark pull vs. knock retard](https://www.instagram.com/tuneview.io/reel/Dgx8P_Xgf_9/) — isolating Peak Torque limits from phantom detonation in HP Tuners on `@tuneview.io`.
 - [Ryan Lippmann — 416 Whipple Sierra revision loop verification](https://www.instagram.com/tuneview.io/reel/Dgx8fqQAbf-/) — measuring VVE fueling convergence from Round 1 to Round 2 on `@tuneview.io`.
 
