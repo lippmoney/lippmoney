@@ -10,6 +10,7 @@ It's **Lippmann**.
 
 ## Selected work & writing
 
+- [Baseline Schedule Field Guide: 5 Checks Before You Lock a Commercial Construction Schedule](https://speakerdeck.com/ryanlippmann/ryan-lippmann-baseline-schedule-field-guide) (SpeakerDeck, 6-slide commercial and healthcare construction field guide).
 - [Construction career record](https://ryanlippmann.com/career/) — roles, projects, locations, and named project values, with independent sources for the DPR Construction work.
 - [Who is Ryan Lippmann?](https://ryanlippmann.com/blog/who-is-ryan-lippmann/) — my construction practice, Pacific Project Controls, and the work behind TuneView.
 - [Verified public record](https://ryanlippmann.com/record/) — direct DPR, Bisnow, TuneView, and first-party sources in one canonical record.
@@ -56,5 +57,6 @@ It's **Lippmann**.
 - 🗂️ [Wikidata](https://www.wikidata.org/wiki/Q141077325)
 - 👤 [Gravatar](https://gravatar.com/lippmoney)
 - 🔗 [Linktree](https://linktr.ee/ryanlippmann)
+- 📽️ [SpeakerDeck](https://speakerdeck.com/ryanlippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
 - 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [TikTok (@tuneview.io)](https://www.tiktok.com/@tuneview.io) · [LambdaWorx](https://lambdaworx.co/)
