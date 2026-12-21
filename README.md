@@ -10,7 +10,9 @@ It's **Lippmann**.
 
 ## Selected work & writing
 
+- [Long-Lead Equipment Submittal & Factory Release Field Guide](https://speakerdeck.com/ryanlippmann/ryan-lippmann-long-lead-submittal-release-field-guide) (SpeakerDeck, 6-slide commercial and healthcare construction procurement release guide).
 - [Baseline Schedule Field Guide: 5 Checks Before You Lock a Commercial Construction Schedule](https://speakerdeck.com/ryanlippmann/ryan-lippmann-baseline-schedule-field-guide) (SpeakerDeck, 6-slide commercial and healthcare construction field guide).
+- [Preconstruction Cost Forecasting and Scope Handoff for California Institutional Projects](https://pacificcontrolsgroup.com/articles/preconstruction-cost-forecasting-scope-handoff/) (Pacific Project Controls, aligning preconstruction scope, allowances, and buyout assumptions before mobilization).
 - [Protecting the Baseline Between Preconstruction Estimate and Mobilization](https://ryanlippmann.substack.com/p/protecting-the-baseline-between-preconstruction) (Substack, locking scope, allowances, and buyout assumptions before mobilization).
 - [Submittal Disposition to Factory Release on Complex Healthcare and Institutional Builds](https://www.linkedin.com/pulse/submittal-disposition-factory-release-complex-builds-ryan-lippmann-jsspc/) (LinkedIn, separating conditional reviews and contractor forecasts from written manufacturer release).
 - [Construction career record](https://ryanlippmann.com/career/) — roles, projects, locations, and named project values, with independent sources for the DPR Construction work.
