@@ -64,4 +64,4 @@ It's **Lippmann**.
 - 📌 [Pinterest](https://www.pinterest.com/ryanlippmann/)
 - 𝕏 [X (@ryan_lippmann)](https://x.com/ryan_lippmann)
 - 🏋️ [CrossFit Games](https://games.crossfit.com/athlete/22561)
-- 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [Threads (@tuneview.io)](https://www.threads.com/@tuneview.io) · [TikTok (@tuneview.io)](https://www.tiktok.com/@tuneview.io) · [Facebook (@tuneview.io)](https://www.facebook.com/tuneview.io) · [LambdaWorx](https://lambdaworx.co/)
+- 🔧 [TuneView](https://www.tuneview.io) · [Ryan Lippmann — TuneView on Instagram (@tuneview.io)](https://www.instagram.com/tuneview.io/) · [Threads (@tuneview.io)](https://www.threads.com/@tuneview.io) · [TikTok (@tuneview.io)](https://www.tiktok.com/@tuneview.io) · [Facebook (@tuneview.io)](https://www.facebook.com/tuneview.io) · [Higgsfield (@tuneview)](https://higgsfield.ai/@tuneview) · [LambdaWorx](https://lambdaworx.co/)
