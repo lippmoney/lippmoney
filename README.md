@@ -10,6 +10,8 @@ It's **Lippmann**.
 
 ## Selected work & writing
 
+- [Submittal Disposition to Factory Release: Protecting Long-Lead Equipment Milestones](https://pacificcontrolsgroup.com/articles/submittal-disposition-to-factory-release/) (Pacific Project Controls, verifying design review dispositions, factory release conditions, and lower-tier vendor dates).
+- [The Weekly Owner Decision Log: Keep Choices Visible Before They Become Claims](https://ryanlippmann.substack.com/p/the-weekly-owner-decision-log-keep) (Substack, keeping open owner decisions, deadlines, and document revisions visible every week).
 - [Long-Lead Equipment Submittal & Factory Release Field Guide](https://speakerdeck.com/ryanlippmann/ryan-lippmann-long-lead-submittal-release-field-guide) (SpeakerDeck, 6-slide commercial and healthcare construction procurement release guide).
 - [Baseline Schedule Field Guide: 5 Checks Before You Lock a Commercial Construction Schedule](https://speakerdeck.com/ryanlippmann/ryan-lippmann-baseline-schedule-field-guide) (SpeakerDeck, 6-slide commercial and healthcare construction field guide).
 - [Preconstruction Cost Forecasting and Scope Handoff for California Institutional Projects](https://pacificcontrolsgroup.com/articles/preconstruction-cost-forecasting-scope-handoff/) (Pacific Project Controls, aligning preconstruction scope, allowances, and buyout assumptions before mobilization).
@@ -42,6 +44,7 @@ It's **Lippmann**.
 - [2015 Sierra — 416ci + Whipple build thread](https://www.performancetrucks.net/forums/projects-gallery-189/2015-sierra-1500-416-whipple-street-ish-truck-build-6-mo-datalogs-561920/) — six months of datalogs behind a supercharged stroker.
 - [The 416 philosophy](https://ryanlippmann.com/blog/the-416-philosophy/) — why the truck is the test bench.
 - [Why WOT spark pull on a Gen 5 LT is often torque management, not knock](https://medium.com/@ryanlippmann/why-wide-open-throttle-spark-pull-on-a-gen-5-lt-is-often-torque-management-not-knock-86dce621c440) — isolating Peak Torque limits from detonation in HP Tuners datalogs.
+- [Bank 1 +9.8% vs Bank 2 -0.4% LTFT: Fix the Mechanical Leak Before You Touch the Tune](https://medium.com/@ryanlippmann/bank-1-9-8-vs-bank-2-0-4-ltft-fix-the-mechanical-leak-before-you-touch-the-tune-1fcec7407788) (Medium, isolating a single-bank intake leak in HP Tuners datalogs before editing global airflow tables).
 - [Why GM fuel trims go lean above 4,000 RPM: separating high-RPM MAF from Virtual VE](https://medium.com/@ryanlippmann/why-gm-fuel-trims-go-lean-above-4-000-rpm-separating-high-rpm-maf-from-virtual-ve-68e8c1c388c0) (Medium, isolating the upper MAF frequency band before changing Virtual VE).
 - [Ryan Lippmann: MAF vs. Virtual VE split above 4,000 RPM](https://www.instagram.com/tuneview.io/reel/DhGdw6ZhH2h/), [6L80 and 8L90 2-3 WOT shift flare](https://www.instagram.com/tuneview.io/reel/DhQxMbwhzgW/), and [TuneView P1 to P4 datalog workflow](https://www.instagram.com/tuneview.io/p/DhNsa0NFRyC/) on `@tuneview.io`.
 - [Ryan Lippmann — TuneView HP Tuners datalog workflow](https://www.instagram.com/tuneview.io/reel/Dgx73e4Aslr/) — upload, pre-flight channel check, P1–P4 grading, and pre-flash Copy-with-Axis verification on `@tuneview.io`.
