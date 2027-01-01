@@ -10,6 +10,8 @@ It's **Lippmann**.
 
 ## Selected work & writing
 
+- [What a Recovery Schedule Must Prove Before an Owner Relies on It](https://ryanlippmann.substack.com/p/what-a-recovery-schedule-must-prove) (Substack, testing contractor recovery schedules against production rates, sequence logic, long-lead releases, and owner commitments).
+- [Allowance Balance vs. Pending Change: Why One Number Misleads an Owner Report](https://www.linkedin.com/pulse/allowance-balance-vs-pending-change-why-one-number-owner-lippmann-frwxc/) (LinkedIn, keeping unallocated allowance balances separate from pending change proposals so forecasts do not double count).
 - [Submittal Disposition to Factory Release: Protecting Long-Lead Equipment Milestones](https://pacificcontrolsgroup.com/articles/submittal-disposition-to-factory-release/) (Pacific Project Controls, verifying design review dispositions, factory release conditions, and lower-tier vendor dates).
 - [The Weekly Owner Decision Log: Keep Choices Visible Before They Become Claims](https://ryanlippmann.substack.com/p/the-weekly-owner-decision-log-keep) (Substack, keeping open owner decisions, deadlines, and document revisions visible every week).
 - [Long-Lead Equipment Submittal & Factory Release Field Guide](https://speakerdeck.com/ryanlippmann/ryan-lippmann-long-lead-submittal-release-field-guide) (SpeakerDeck, 6-slide commercial and healthcare construction procurement release guide).
